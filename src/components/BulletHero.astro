@@ -107,6 +107,7 @@ const tags = [
           </div>
           <p class="hud" aria-hidden="true"><span class="dot"></span><span data-hud>{steps[0].hud}</span></p>
           <p class="drag" aria-hidden="true">Arrastra para girar</p>
+          <p class="nogl">Animación 3D no disponible en este navegador: activa la aceleración por hardware (WebGL) para verla.</p>
         </figure>
         <ol class="steps" aria-label="Balística del cartucho, paso a paso">
           {steps.map((s, i) => (
@@ -197,7 +198,11 @@ const tags = [
       if (!lib) return;
       const { mountBullet } = lib;
       ctrl = mountBullet(stage, { onLabels });
-      if (!ctrl) return;
+      if (!ctrl) {
+        // No WebGL (3D acceleration off or blocked): keep the image and say how to see the animation.
+        hero.classList.add('no-webgl');
+        return;
+      }
       hero.classList.add('is-live');
       update();
     };
@@ -245,6 +250,13 @@ const tags = [
     color: var(--ink); background: var(--amber); padding: 0.2rem 0.55rem; border-radius: 4px;
   }
   .stage { position: relative; margin: 0; min-height: 0; }
+  /* No WebGL (hardware acceleration off or blocked): the image stays, with a hint. */
+  .nogl {
+    position: absolute; z-index: 2; left: 50%; bottom: 0.5rem; transform: translateX(-50%); margin: 0; display: none;
+    width: max-content; max-width: calc(100% - 1rem); padding: 0.5rem 0.9rem; border-radius: 12px; text-align: center;
+    font-size: 0.78rem; line-height: 1.4; color: var(--white); background: rgba(14, 16, 19, 0.8); border: 1px solid var(--line-on-ink);
+  }
+  .no-webgl .nogl { display: block; }
   /* Soft studio glow behind the cartridge. */
   .stage::before {
     content: ''; position: absolute; inset: 8%; border-radius: 50%; pointer-events: none;
