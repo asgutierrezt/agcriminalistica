@@ -65,6 +65,7 @@ const posterAlt = full
 
     <p class="hint" aria-hidden="true">Toca un marcador ▲</p>
     <p class="loading" aria-hidden="true"><span class="spin"></span>Cargando escena 3D…</p>
+    <p class="nogl">Animación 3D no disponible en este navegador: activa la aceleración por hardware (WebGL) para verla.</p>
 
     {full && (
       <div class="timeline">
@@ -170,7 +171,12 @@ const posterAlt = full
           setPlaying(playing);
         },
       });
-      if (!ctrl) return;
+      if (!ctrl) {
+        // No WebGL (3D acceleration off or blocked): keep the image and say how to see the animation.
+        root.classList.remove('is-loading');
+        root.classList.add('no-webgl');
+        return;
+      }
       root.classList.add('is-live');
       root.classList.remove('is-loading');
       setPlaying(ctrl.playing);
@@ -259,6 +265,13 @@ const posterAlt = full
     color: var(--white); background: rgba(14, 16, 19, 0.75); border: 1px solid var(--line-on-ink);
   }
   .is-loading:not(.is-live) .loading { display: inline-flex; }
+  /* No WebGL (hardware acceleration off or blocked): the image stays, with a hint. */
+  .nogl {
+    position: absolute; z-index: 2; left: 50%; bottom: 1rem; transform: translateX(-50%); margin: 0; display: none;
+    width: max-content; max-width: calc(100% - 2rem); padding: 0.5rem 0.9rem; border-radius: 12px; text-align: center;
+    font-size: 0.78rem; line-height: 1.4; color: var(--white); background: rgba(14, 16, 19, 0.8); border: 1px solid var(--line-on-ink);
+  }
+  .no-webgl .nogl { display: block; }
   .spin { width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.25); border-top-color: var(--amber); animation: spin 0.8s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
   /* WebGL context lost (phone memory, app switch): back to the poster until it returns. */
