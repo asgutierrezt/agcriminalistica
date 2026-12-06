@@ -1,0 +1,42 @@
+# agcriminalistica.com
+
+Sitio público de AG Criminalística: Astro 7 + three.js, publicado en GitHub Pages.
+La academia (aula de pago) es otro repositorio: `maximilianoalonsovolarich/agcriminalistica-academia`
+(`academia.agcriminalistica.com`). Los dos se trabajan igual (ver «Cómo se entregan los cambios»).
+
+## Cómo se entregan los cambios
+
+1. Rama nueva desde `origin/main` (en sesiones de Claude en la nube, la rama `claude/…` que asigne la sesión).
+2. Cambio, y antes de subirlo: `npm run check` y `npm run build` sin errores.
+   Si toca algo visible o las escenas 3D: capturas con Playwright y Lighthouse móvil en 100.
+3. Pull request contra `main`.
+4. **Claude fusiona su propio PR sin pedir permiso** cuando la comprobación «Comprobar cambios» pasa
+   (autorizado por el dueño del proyecto el 2026-12-06). Fusionar con merge commit.
+5. Al fusionar, `deploy.yml` publica solo («Deploy to GitHub Pages», unos 2 minutos): confirmar que terminó bien
+   y avisar al usuario en español con el enlace a la página cambiada.
+6. Si la comprobación falla, se arregla en la misma rama; nunca se fusiona en rojo.
+
+Pull requests de Dependabot (uno al mes, agrupado): construir el sitio con esas versiones y comparar capturas
+de las escenas 3D (portada y `/servicios/reconstruccion-3d-de-hechos/`) con `main`. Si se ven igual y la
+comprobación pasa, fusionarlo. Si ya está cubierto por otro cambio, cerrarlo. Las versiones mayores se revisan a mano.
+
+## Reglas fijas del sitio
+
+- **Nunca** mostrar el teléfono ni el correo del dueño en la web. Contacto solo por el formulario y WhatsApp;
+  el mensaje precargado de WhatsApp es neutro (sin cursos).
+- El único lugar con datos del desarrollador es el diálogo de crédito «Codemaxon».
+- Afiliados de Amazon: todos los enlaces con `tag=agcriminalist-20`; aviso exacto
+  «Como afiliado de Amazon, gano con las compras que cumplen los requisitos.»; sin precios escritos a mano;
+  sin enlaces de Amazon en correos ni PDF; sin copiar imágenes de Amazon.
+- Nunca pedir contraseñas, códigos SMS, cédulas ni datos bancarios.
+- PageSpeed móvil en 100: three.js se carga solo al interactuar o a los 5 s (`startWhenEngaged` en
+  `src/lib/loadModule.ts`); sin WebGL se queda la imagen con el aviso `.nogl`.
+- `/informacion-util/` va aislada: sin cabecera, pie ni menú, y sin enlaces hacia ella.
+- Textos de la web en español neutro (Ecuador).
+
+## Comprobación local
+
+- Chromium preinstalado en la nube: `/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` (pasarlo como
+  `executablePath`; para WebGL: `--use-angle=swiftshader --enable-unsafe-swiftshader`).
+- Lighthouse: `CHROME_PATH=<ese chromium> npx -y lighthouse@13 <url> --form-factor=mobile`.
+- Figuras 3D: `scripts/figures/bake-figures.mjs` genera `public/figures/*.bin`.
