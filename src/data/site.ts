@@ -8,8 +8,8 @@ export const SITE = {
     'Peritaje criminalístico, reconstrucción 3D de los hechos y consultoría pericial para abogados en todo Ecuador. También formamos peritos con cursos online de criminalística.',
   // Never rendered on the page (only the WhatsApp button and the form are shown);
   // kept for structured data and the wa.me link.
-  phone: '+593958853625',
-  whatsapp: 'https://wa.me/593958853625',
+  phone: '+593997154524',
+  whatsapp: 'https://wa.me/593997154524',
   founder: 'Lcdo. Alberto Gutiérrez',
   partner: 'SIAF Cía. Ltda.',
   social: {
