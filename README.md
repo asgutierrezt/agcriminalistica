@@ -23,7 +23,9 @@ npm run check    # verificación de tipos
 - **Escena 3D:** `src/lib/crimeScene.ts` (Three.js, se carga de forma diferida).
 - **Preguntas frecuentes:** `src/data/faq.ts`.
 
-El formulario de contacto envía los mensajes al correo configurado en la cuenta de Web3Forms (no figura en el código).
+El formulario de contacto envía los mensajes a `info@agcriminalistica.com`. El destino se configura en la cuenta de
+Web3Forms (Settings → Email Configuration), no en el código. No enviar correo directo desde el sitio con una clave de
+un proveedor: es un sitio estático en un repositorio público y la clave quedaría a la vista.
 
 ## Derechos
 
