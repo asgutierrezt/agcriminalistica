@@ -9,7 +9,7 @@
  */
 
 const OWNER = 'info@agcriminalistica.com'; // recibe el aviso de cada descarga
-const REPLY_TO = 'asgutierrezt@gmail.com'; // a quién responden los visitantes (puede ser info@agcriminalistica.com)
+const REPLY_TO = 'info@agcriminalistica.com'; // a quién responden los visitantes
 const SITE = 'https://agcriminalistica.com';
 
 const MANUALS = {
