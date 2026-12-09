@@ -12,8 +12,7 @@ const crumbs = [{ name: 'Inicio', path: '/' }, { name: 'Nosotros', path: '/nosot
 const person = {
   '@type': 'Person',
   name: 'Alberto Gutiérrez',
-  honorificPrefix: 'Lcdo.',
-  jobTitle: 'Licenciado en Criminalística',
+  honorificPrefix: 'Magíster',
   worksFor: { '@id': `${SITE.url}/#organization` },
   sameAs: [SITE.social.linkedin],
 };
@@ -25,7 +24,7 @@ const values = [
 ---
 <Base
   title="Nosotros: peritos criminalísticos en Ecuador"
-  description="Conoce a AG Criminalística: equipo de expertos en criminalística dirigido por el Lcdo. Alberto Gutiérrez. Peritaje, reconstrucción 3D de hechos, consultoría y capacitación."
+  description="Conoce a AG Criminalística: equipo de expertos en criminalística dirigido por el Magíster Alberto Gutiérrez. Peritaje, reconstrucción 3D de hechos, consultoría y capacitación."
   schema={[person, breadcrumbSchema(crumbs)]}
 >
   <PageHero
@@ -89,14 +88,13 @@ const values = [
   <section class="section ink grid-bg">
     <div class="container two">
       <!-- Credential card (forensic ID style) in place of a photo. -->
-      <div class="badge" aria-label="Credencial: Lcdo. Alberto Gutiérrez, Licenciado en Criminalística">
+      <div class="badge" aria-label="Credencial: Magíster Alberto Gutiérrez">
         <Fingerprint class="badge-fp" />
         <div class="badge-top">
           <span class="mono" aria-hidden="true">AG</span>
           <span class="badge-k">Credencial · Dirección académica</span>
         </div>
-        <p class="badge-name">Lcdo. Alberto Gutiérrez</p>
-        <p class="badge-role">Licenciado en Criminalística</p>
+        <p class="badge-name">Magíster Alberto Gutiérrez</p>
         <dl>
           <div><dt>Áreas</dt><dd>Peritaje · Reconstrucción 3D · Formación</dd></div>
           <div><dt>Cobertura</dt><dd>Todo Ecuador</dd></div>
@@ -105,9 +103,9 @@ const values = [
       </div>
       <div class="copy">
         <p class="label cyan">Dirección académica</p>
-        <h2 class="h-section">Lcdo. Alberto Gutiérrez</h2>
+        <h2 class="h-section">Magíster Alberto Gutiérrez</h2>
         <p>
-          Licenciado en Criminalística, autor de los artículos de nuestro blog y divulgador de la investigación
+          Autor de los artículos de nuestro blog y divulgador de la investigación
           científica del delito: la investigación criminalística en Ecuador, la crisis carcelaria y el campo laboral
           del criminalista.
         </p>
@@ -149,8 +147,7 @@ const values = [
     font-weight: 900; font-size: 1.25rem; letter-spacing: -0.02em; color: var(--ink); background: var(--amber);
   }
   .badge-k { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); }
-  .badge-name { margin: 0; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
-  .badge-role { margin: 0 0 0.6rem; color: var(--muted-on-ink); }
+  .badge-name { margin: 0 0 0.6rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
   .badge dl { margin: 0; display: grid; gap: 0.5rem; padding-top: 0.9rem; border-top: 1px dashed rgba(255, 255, 255, 0.16); }
   .badge dl div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.6rem; }
   .badge dt { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-on-ink); padding-top: 0.15rem; }
