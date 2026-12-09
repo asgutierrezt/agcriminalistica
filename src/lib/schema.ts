@@ -12,7 +12,7 @@ export const organizationSchema = {
   image: `${SITE.url}/logo-ag-criminalistica.png`,
   description: SITE.description,
   telephone: SITE.phone,
-  founder: { '@type': 'Person', name: 'Alberto Gutiérrez', jobTitle: 'Licenciado en Criminalística' },
+  founder: { '@type': 'Person', name: 'Alberto Gutiérrez', honorificPrefix: 'Magíster' },
   areaServed: { '@type': 'Country', name: 'Ecuador' },
   address: { '@type': 'PostalAddress', addressCountry: 'EC' },
   knowsAbout: [

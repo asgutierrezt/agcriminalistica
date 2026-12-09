@@ -11,7 +11,7 @@ tags: ['ransomware', 'ciberseguridad', 'CNT', 'Ecuador', 'phishing']
 featured: true
 ---
 
-*Por Lcdo. Alberto Gutiérrez*
+*Por Magíster Alberto Gutiérrez*
 
 Era el año 1989 y los disquetes de 5,25 pulgadas vivían sus años de popularidad: representaban la manera más fácil y rápida de compartir información. Con la etiqueta “Disquete de información introductoria sobre el SIDA” (enfermedad identificada casi una década antes), **20 000 copias fueron distribuidas en unos 90 países** por correo postal. Al ejecutar el disquete, el usuario encontraba un cuestionario que le permitiría conocer si pertenecía a algún grupo con mayor riesgo de contraer VIH.
 
