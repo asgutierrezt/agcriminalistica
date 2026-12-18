@@ -69,6 +69,10 @@ const services = defineCollection({
       code: z.string(),
       order: z.number(),
       interes: z.string(),
+      /** WhatsApp message prefilled by this service's buttons (defaults to the neutral one). */
+      whatsapp: z.string().optional(),
+      /** Show the cover next to the intro text (off for long, single-column intros). */
+      coverInline: z.boolean().default(true),
       cover: image(),
       coverAlt: z.string(),
       benefits: z.array(z.object({ t: z.string(), d: z.string() })),
