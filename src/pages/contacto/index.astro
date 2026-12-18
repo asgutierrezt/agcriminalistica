@@ -4,12 +4,13 @@ import PageHero from '../../components/PageHero.astro';
 import ContactForm from '../../components/ContactForm.astro';
 import Icon from '../../components/Icon.astro';
 import { breadcrumbSchema } from '../../lib/schema';
-import { SITE, whatsappLink } from '../../data/site';
+import { SITE, whatsappLink, mailLink } from '../../data/site';
 
 const crumbs = [{ name: 'Inicio', path: '/' }, { name: 'Contacto', path: '/contacto/' }];
 const contactPage = { '@type': 'ContactPage', name: 'Contacto AG Criminalística', url: `${SITE.url}/contacto/` };
 const channels = [
   { icon: 'whatsapp', t: 'WhatsApp', v: 'Respuesta rápida', href: whatsappLink(), ext: true },
+  { icon: 'mail', t: 'Correo', v: SITE.email, href: mailLink(), ext: false },
   { icon: 'instagram', t: 'Instagram', v: '@agcriminalistica', href: SITE.social.instagram, ext: true },
   { icon: 'facebook', t: 'Facebook', v: '/agcriminalistica', href: SITE.social.facebook, ext: true },
 ] as const;

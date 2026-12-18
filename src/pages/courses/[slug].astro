@@ -9,7 +9,7 @@ import ReadMore from '../../components/ReadMore.astro';
 import CoursesLaunchNotice from '../../components/CoursesLaunchNotice.astro';
 import { getCourses, type Course } from '../../lib/utils';
 import { breadcrumbSchema, ORG_ID } from '../../lib/schema';
-import { SITE, whatsappLink } from '../../data/site';
+import { SITE, whatsappLink, mailLink } from '../../data/site';
 
 export async function getStaticPaths() {
   const courses = await getCourses();
@@ -24,6 +24,7 @@ const BIBLIO: Record<string, string[]> = {
   criminalistica: ['montiel-criminalistica', 'saferstein', 'fisher', 'es-peritaje'],
   'informatica-forense': ['casey', 'saferstein'],
   'investigacion-del-crimen': ['moreno-introduccion', 'rodriguez-criminologia', 'geberth', 'bertino'],
+  'introduccion-a-la-criminalistica': ['montiel-criminalistica', 'moreno-introduccion', 'saferstein'],
 };
 
 const crumbs = [
@@ -42,8 +43,16 @@ const courseSchema = {
   isAccessibleForFree: d.price === 'Gratis',
   teaches: d.outcomes,
   syllabusSections: d.modules.map((m) => ({ '@type': 'Syllabus', name: m })),
+  hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', inLanguage: SITE.lang },
 };
-const wa = whatsappLink();
+const faqSchema = d.faq.length
+  ? [{
+      '@type': 'FAQPage',
+      mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }]
+  : [];
+const wa = whatsappLink(d.whatsapp);
+const mail = mailLink(`Información: ${d.title}`);
 ---
 <Base
   title={d.seoTitle}
@@ -51,21 +60,30 @@ const wa = whatsappLink();
   socialDescription={d.tagline}
   image={d.cover}
   imageAlt={d.coverAlt}
-  schema={[courseSchema, breadcrumbSchema(crumbs)]}
+  schema={[courseSchema, ...faqSchema, breadcrumbSchema(crumbs)]}
 >
   <PageHero label={`${d.code} · ${d.status}`} title={d.title} lead={d.tagline} crumbs={crumbs}>
     <ul class="facts">
       <li><span>Modalidad</span><strong>{d.modality}</strong></li>
       <li><span>Estado</span><strong>{d.status}</strong></li>
-      <li><span>Inicio</span><strong>Por confirmar</strong></li>
+      <li><span>Inicio</span><strong>{d.soon ? 'Muy pronto' : 'Por confirmar'}</strong></li>
       <li><span>Módulos</span><strong>{d.modules.length}</strong></li>
     </ul>
     <div class="btn-row hero-cta">
-      <a class="btn btn-primary" href={`/contacto/?interes=${course.id}`}>Avisarme del lanzamiento <Icon name="arrow" /></a>
-      <a class="btn btn-ghost" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" /> WhatsApp</a>
+      {d.soon ? (
+        <>
+          <a class="btn btn-primary" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" /> Pedir información</a>
+          <a class="btn btn-ghost" href={mail}><Icon name="mail" /> {SITE.email}</a>
+        </>
+      ) : (
+        <>
+          <a class="btn btn-primary" href={`/contacto/?interes=${course.id}`}>Avisarme del lanzamiento <Icon name="arrow" /></a>
+          <a class="btn btn-ghost" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" /> WhatsApp</a>
+        </>
+      )}
     </div>
   </PageHero>
-  <div class="container notice-wrap"><CoursesLaunchNotice interes={course.id} /></div>
+  {!d.soon && <div class="container notice-wrap"><CoursesLaunchNotice interes={course.id} /></div>}
 
   <section class="section">
     <div class="container layout">
@@ -85,16 +103,43 @@ const wa = whatsappLink();
           {d.modules.map((m, i) => <li><span class="marker square" style="--s:36px">{i + 1}</span> {m}</li>)}
         </ol>
 
+        {d.faq.length > 0 && (
+          <>
+            <h2>Preguntas frecuentes</h2>
+            <div class="faq">
+              {d.faq.map((f) => (
+                <details>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </>
+        )}
+
         <div class="biblio"><ReadMore ids={BIBLIO[course.id] ?? []} title="Bibliografía recomendada" /></div>
       </div>
 
       <aside class="side">
         <div class="box ink grid-bg">
-          <p class="label cyan">Inscripciones</p>
-          <p class="big">Aún no abiertas</p>
-          <p>Este curso está en preparación y todavía no tiene fecha de inicio. Déjanos tus datos y te avisaremos primero cuando abramos inscripciones.</p>
-          <a class="btn btn-primary" href={`/contacto/?interes=${course.id}`}>Avisarme del lanzamiento <Icon name="arrow" /></a>
-          <a class="btn btn-ghost" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" /> Escribir por WhatsApp</a>
+          {d.soon ? (
+            <>
+              <p class="label cyan">Próxima apertura</p>
+              <p class="big">Abre muy pronto</p>
+              <p>Estamos por habilitar este curso. Escríbenos y te enviamos la fecha de inicio, la duración y el precio en cuanto se confirmen.</p>
+              <a class="btn btn-primary" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" /> Consultar por WhatsApp</a>
+              <a class="btn btn-ghost" href={mail}><Icon name="mail" /> Escribir al correo</a>
+              <a class="btn btn-ghost" href={`/contacto/?interes=${course.id}`}>Usar el formulario <Icon name="arrow" /></a>
+            </>
+          ) : (
+            <>
+              <p class="label cyan">Inscripciones</p>
+              <p class="big">Aún no abiertas</p>
+              <p>Este curso está en preparación y todavía no tiene fecha de inicio. Déjanos tus datos y te avisaremos primero cuando abramos inscripciones.</p>
+              <a class="btn btn-primary" href={`/contacto/?interes=${course.id}`}>Avisarme del lanzamiento <Icon name="arrow" /></a>
+              <a class="btn btn-ghost" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" /> Escribir por WhatsApp</a>
+            </>
+          )}
           <ul class="incl">
             <li><Icon name="chat" size={18} /> Seguimiento académico</li>
             <li><Icon name="book" size={18} /> Biblioteca online</li>
@@ -134,6 +179,9 @@ const wa = whatsappLink();
   .modules { list-style: none; padding: 0; display: grid; gap: 0.6rem; }
   .modules li { display: flex; gap: 1rem; align-items: center; padding: 0.9rem 1rem; background: var(--white); border: 1px solid var(--line); border-radius: 12px; font-weight: 600; }
   .biblio { margin-top: 2.5rem; }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { padding: 1rem 0; cursor: pointer; font-weight: 700; min-height: 48px; }
+  .faq details p { padding-bottom: 1rem; color: #1b2733; line-height: 1.7; }
   .side { position: sticky; top: calc(var(--header-h) + 1rem); }
   .box { display: grid; gap: 0.9rem; padding: 1.6rem; border-radius: 18px; }
   .big { font-size: 1.8rem; font-weight: 850; color: var(--amber) !important; line-height: 1.1; }
