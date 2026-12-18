@@ -44,6 +44,7 @@ const courses = defineCollection({
       modality: z.string().default('Online'),
       /** About to open: the page invites people to ask by WhatsApp or email. */
       soon: z.boolean().default(false),
+      certificate: z.string().optional(),
       /** WhatsApp message prefilled by this course's buttons. */
       whatsapp: z.string().optional(),
       faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
