@@ -12,9 +12,9 @@ export const organizationSchema = {
   image: `${SITE.url}/logo-ag-criminalistica.png`,
   description: SITE.description,
   telephone: SITE.phone,
-  founder: { '@type': 'Person', name: 'Alberto Gutiérrez', honorificPrefix: 'Magíster' },
+  founder: { '@type': 'Person', name: 'Alberto Gutiérrez', honorificPrefix: 'Magíster', url: `${SITE.url}/nosotros/`, sameAs: [SITE.social.linkedin] },
   areaServed: { '@type': 'Country', name: 'Ecuador' },
-  address: { '@type': 'PostalAddress', addressCountry: 'EC' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Quito', addressCountry: 'EC' },
   knowsAbout: [
     'Peritaje criminalístico',
     'Reconstrucción 3D de hechos',

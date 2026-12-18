@@ -4,13 +4,13 @@ import Icon from './Icon.astro';
 import type { Course } from '../lib/utils';
 interface Props { course: Course; headingLevel?: 2 | 3 }
 const { course, headingLevel = 3 } = Astro.props;
-const { title, tagline, cover, code, status, price, modules } = course.data;
+const { title, tagline, cover, coverAlt, code, status, price, modules } = course.data;
 const H = `h${headingLevel}` as 'h2' | 'h3';
 const href = `/courses/${course.id}/`;
 ---
 <article class="course reveal">
   <div class="media">
-    <Image src={cover} alt="" widths={[400, 640, 820]} sizes="(min-width: 1040px) 380px, (min-width: 720px) 45vw, 92vw" class="img" />
+    <Image src={cover} alt={coverAlt} widths={[400, 640, 820]} sizes="(min-width: 1040px) 380px, (min-width: 720px) 45vw, 92vw" class="img" />
     <span class="code">{code}</span>
     {price === 'Gratis' && <span class="free">Gratis</span>}
   </div>

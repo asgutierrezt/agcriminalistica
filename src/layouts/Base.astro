@@ -14,6 +14,8 @@ import defaultOg from '../assets/img/ciencias-forenses-laboratorio.jpg';
 interface Props {
   title: string;
   description: string;
+  /** Shorter, share-oriented text for Open Graph / social cards (defaults to description). */
+  socialDescription?: string;
   image?: ImageMetadata;
   imageAlt?: string;
   type?: 'website' | 'article';
@@ -31,6 +33,7 @@ interface Props {
 const {
   title,
   description,
+  socialDescription = description,
   image = defaultOg,
   imageAlt = 'AG Criminalística, capacitación en ciencias forenses',
   type = 'website',
@@ -84,7 +87,7 @@ const jsonLd = {
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:locale" content={SITE.locale} />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={socialDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogUrl} />
     <meta property="og:image:width" content="1200" />
@@ -96,7 +99,7 @@ const jsonLd = {
     {tags.map((tag) => <meta property="article:tag" content={tag} />)}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={socialDescription} />
     <meta name="twitter:image" content={ogUrl} />
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

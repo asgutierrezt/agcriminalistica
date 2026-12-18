@@ -1,6 +1,6 @@
 ---
 title: 'El informe pericial: estructura y partes según la normativa ecuatoriana'
-seoTitle: 'Informe pericial: estructura y partes (Reglamento del Sistema Pericial)'
+seoTitle: 'Informe pericial en Ecuador: estructura y partes'
 description: 'Cómo se estructura un informe pericial en Ecuador según los artículos 19 y 20 del Reglamento del Sistema Pericial Integral de la Función Judicial.'
 pubDate: 2019-07-19
 updatedDate: 2021-08-05

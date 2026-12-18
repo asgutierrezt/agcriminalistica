@@ -1,6 +1,6 @@
 ---
 title: 'Cadena de custodia: qué es y por qué es clave en la investigación criminal'
-seoTitle: 'Cadena de custodia: qué es y por qué es clave en la investigación'
+seoTitle: 'Cadena de custodia: qué es y por qué es clave'
 description: 'Qué es la cadena de custodia, cómo garantiza la integridad y trazabilidad de la evidencia desde la escena del delito hasta el tribunal y por qué es su punto débil.'
 pubDate: 2019-07-19
 updatedDate: 2020-12-02

@@ -1,6 +1,6 @@
 ---
 title: 'Criminalística: curso para la formación de peritos'
-seoTitle: 'Curso de Criminalística y formación de peritos judiciales en Ecuador'
+seoTitle: 'Curso de Criminalística y formación de peritos en Ecuador'
 description: 'Curso online de Criminalística para formarte como perito judicial en Ecuador: inspección ocular, cadena de custodia, normativa del CNJ e informe técnico pericial.'
 tagline: 'Desarrolla las competencias para dirigir procesos de investigación pericial y presentar dictámenes sólidos ante un tribunal.'
 cover: ../../assets/img/curso-criminalistica.jpg

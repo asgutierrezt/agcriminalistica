@@ -4,13 +4,13 @@ import Icon from './Icon.astro';
 import type { Service } from '../lib/utils';
 interface Props { service: Service; headingLevel?: 2 | 3; featured?: boolean }
 const { service, headingLevel = 3, featured = false } = Astro.props;
-const { shortTitle, tagline, cover, icon, code, useCases } = service.data;
+const { shortTitle, tagline, cover, coverAlt, icon, code, useCases } = service.data;
 const H = `h${headingLevel}` as 'h2' | 'h3';
 const href = `/servicios/${service.id}/`;
 ---
 <article class:list={['svc reveal', { featured }]}>
   <div class="media">
-    <Image src={cover} alt="" widths={[420, 640, 900]} sizes="(min-width: 1040px) 400px, (min-width: 720px) 45vw, 92vw" class="img" />
+    <Image src={cover} alt={coverAlt} widths={[420, 640, 900]} sizes="(min-width: 1040px) 400px, (min-width: 720px) 45vw, 92vw" class="img" />
     <span class="tag">{code} · INDICIO</span>
   </div>
   <div class="body">
