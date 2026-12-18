@@ -32,6 +32,8 @@ comprobación pasa, fusionarlo. Si ya está cubierto por otro cambio, cerrarlo. 
   «Como afiliado de Amazon, gano con las compras que cumplen los requisitos.»; sin precios escritos a mano;
   sin enlaces de Amazon en correos ni PDF; sin copiar imágenes de Amazon.
 - Nunca pedir contraseñas, códigos SMS, cédulas ni datos bancarios.
+- Sin precios de los servicios (peritajes, reconstrucciones, consultoría) en la web ni en el schema (pedido del dueño,
+  2026-12-18): se cotiza por WhatsApp, correo o formulario. Tampoco montos legales (SPPAT, multas) que puedan quedar viejos.
 - PageSpeed móvil en 100: three.js se carga solo al interactuar o a los 5 s (`startWhenEngaged` en
   `src/lib/loadModule.ts`); sin WebGL se queda la imagen con el aviso `.nogl`.
 - `/informacion-util/` va aislada: sin cabecera, pie ni menú, y sin enlaces hacia ella.
