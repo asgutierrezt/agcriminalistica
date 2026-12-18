@@ -25,8 +25,8 @@ comprobación pasa, fusionarlo. Si ya está cubierto por otro cambio, cerrarlo. 
 - **Nunca** mostrar el teléfono del dueño ni correos personales en la web. Contacto por el formulario, WhatsApp y
   el correo público `info@agcriminalistica.com` (autorizado el 2026-12-18). El mensaje precargado general de WhatsApp
   es neutro; los botones de un servicio o curso pueden llevar su propio mensaje.
-- No nombrar en la web al director ni a la consultora asociada (pedido del dueño, 2026-12-18): se habla de
-  «la dirección académica» y de «AG Criminalística».
+- El director, el magíster Alberto Gutiérrez, se nombra solo en pequeño dentro de los textos (Nosotros, cursos), sin
+  destacarlo (pedido del dueño, 2026-12-18). No nombrar a la consultora asociada.
 - El único lugar con datos del desarrollador es el diálogo de crédito «Codemaxon».
 - Afiliados de Amazon: todos los enlaces con `tag=agcriminalist-20`; aviso exacto
   «Como afiliado de Amazon, gano con las compras que cumplen los requisitos.»; sin precios escritos a mano;

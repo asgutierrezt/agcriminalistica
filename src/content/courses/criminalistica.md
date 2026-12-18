@@ -10,6 +10,7 @@ order: 0
 status: 'Próxima apertura'
 price: 'Por confirmar'
 soon: true
+certificate: 'De participación'
 whatsapp: 'Hola, quiero información del curso de criminalística online.'
 audience:
   - 'Bachilleres que están pensando en estudiar la carrera y quieren conocerla antes.'
@@ -32,9 +33,11 @@ faq:
   - q: '¿Necesito estudios previos?'
     a: 'No. El curso está pensado para empezar desde cero, en lenguaje sencillo.'
   - q: '¿Es online?'
-    a: 'Sí, se sigue en línea desde cualquier lugar de Ecuador.'
-  - q: '¿Cuándo empieza, cuánto cuesta y qué certificado entrega?'
-    a: 'Estamos por habilitarlo. La fecha de inicio, el precio, la duración y el certificado se confirman muy pronto: escríbenos por WhatsApp o al correo y te los enviamos apenas estén definidos.'
+    a: 'Sí, es 100 % online: se sigue en línea desde cualquier lugar de Ecuador.'
+  - q: '¿Entrega certificado?'
+    a: 'Sí. Al terminar recibes un certificado de participación de AG Criminalística.'
+  - q: '¿Cuándo empieza y cuánto cuesta?'
+    a: 'Estamos por habilitarlo. La fecha de inicio, el precio y la duración se confirman muy pronto: escríbenos por WhatsApp o al correo y te los enviamos apenas estén definidos.'
   - q: '¿Sirve para ver si me gusta la carrera?'
     a: 'Sí. Es una formación corta y práctica para conocer el trabajo del criminalista antes de decidir si estudias una carrera universitaria.'
   - q: '¿Me acredita como perito?'
@@ -46,6 +49,6 @@ updatedDate: 2026-12-18
 
 ¿Te interesa la criminalística pero no sabes por dónde empezar? Este **curso de criminalística online para principiantes** te muestra, **desde cero y en línea**, cómo se investiga un hecho con método científico: qué se hace en la escena del crimen, cómo se protege la evidencia con la **cadena de custodia**, cómo se identifican las **huellas dactilares**, qué analiza la **balística** y cómo termina todo en un **informe pericial** ante un tribunal.
 
-Lo dictan peritos en ejercicio, con ejemplos explicados sin tecnicismos. Es una formación corta y práctica para conocer la profesión antes de comprometerte con una carrera de varios años, o para complementar tus estudios o tu trabajo.
+Lo dictan peritos en ejercicio, bajo la dirección académica del magíster Alberto Gutiérrez, con ejemplos explicados sin tecnicismos. Es una formación corta y práctica para conocer la profesión antes de comprometerte con una carrera de varios años, o para complementar tus estudios o tu trabajo.
 
 Estamos por habilitarlo. **Escríbenos por WhatsApp o al correo** y te enviamos la fecha de inicio, la duración, la modalidad y el precio en cuanto se confirmen.

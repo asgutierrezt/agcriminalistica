@@ -43,6 +43,7 @@ const courseSchema = {
   isAccessibleForFree: d.price === 'Gratis',
   teaches: d.outcomes,
   syllabusSections: d.modules.map((m) => ({ '@type': 'Syllabus', name: m })),
+  ...(d.certificate && { educationalCredentialAwarded: `Certificado ${d.certificate.toLowerCase()}` }),
   hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', inLanguage: SITE.lang },
 };
 const faqSchema = d.faq.length
@@ -68,6 +69,7 @@ const mail = mailLink(`Información: ${d.title}`);
       <li><span>Estado</span><strong>{d.status}</strong></li>
       <li><span>Inicio</span><strong>{d.soon ? 'Muy pronto' : 'Por confirmar'}</strong></li>
       <li><span>Módulos</span><strong>{d.modules.length}</strong></li>
+      {d.certificate && <li><span>Certificado</span><strong>{d.certificate}</strong></li>}
     </ul>
     <div class="btn-row hero-cta">
       {d.soon ? (
