@@ -1,6 +1,6 @@
 ---
 title: 'Investigación del crimen'
-seoTitle: 'Curso gratuito de Investigación del Crimen: método científico y ley penal'
+seoTitle: 'Curso gratuito de Investigación del Crimen online'
 description: 'Curso online gratuito de Investigación del Crimen: metodología científica de la criminalística y aspectos legales de la investigación penal, trabajando en sincronía.'
 tagline: 'Une el método científico y el proceso penal para investigar hechos delictivos con fundamento técnico y legal.'
 cover: ../../assets/img/curso-investigacion-del-crimen.jpg

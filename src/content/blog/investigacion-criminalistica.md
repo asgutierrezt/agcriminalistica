@@ -1,7 +1,7 @@
 ---
 title: 'Investigación criminalística en Ecuador: crisis carcelaria y campo profesional'
 seoTitle: 'Investigación criminalística en Ecuador: retos y campo laboral'
-description: 'La investigación criminalística en Ecuador: qué aporta ante la crisis carcelaria, en qué se diferencia de la criminología y cuál es el campo laboral del criminalista.'
+description: 'Investigación criminalística en Ecuador: qué aporta ante la crisis carcelaria, en qué se diferencia de la criminología y el campo laboral del criminalista.'
 pubDate: 2021-07-19
 updatedDate: 2026-10-19
 cover: ../../assets/img/investigacion-criminalistica-cover.jpg

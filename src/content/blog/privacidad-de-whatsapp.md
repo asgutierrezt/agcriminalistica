@@ -1,6 +1,6 @@
 ---
 title: 'Políticas de privacidad de WhatsApp: ¿nos espía?'
-seoTitle: 'Privacidad de WhatsApp: metadatos, datos personales y alternativas'
+seoTitle: 'Privacidad de WhatsApp: metadatos, datos y alternativas'
 description: 'Qué cambió en las condiciones de WhatsApp, qué son los metadatos, qué datos se comparten con Facebook y por qué millones migraron a Signal o Telegram.'
 pubDate: 2021-01-21
 updatedDate: 2021-01-21

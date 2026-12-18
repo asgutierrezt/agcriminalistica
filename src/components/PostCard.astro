@@ -11,7 +11,7 @@ const { title, cover, coverAlt, category, pubDate } = post.data;
   <a href={`/${post.id}/`} class="media" tabindex="-1" aria-hidden="true">
     <Image
       src={cover}
-      alt=""
+      alt={coverAlt}
       widths={[360, 560, 760]}
       sizes="(min-width: 1040px) 360px, (min-width: 720px) 45vw, 92vw"
       loading={eager ? 'eager' : 'lazy'}

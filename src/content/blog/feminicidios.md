@@ -1,6 +1,6 @@
 ---
 title: 'Retos en la investigación de los casos de femicidio'
-seoTitle: 'Investigación forense del femicidio: retos y protocolo criminalístico'
+seoTitle: 'Investigación forense del femicidio: retos y protocolo'
 description: 'Cómo investigar un femicidio con perspectiva de género: actuaciones en la escena, necropsia, autopsia médico-legal y el papel de la criminología. Cifras en Ecuador.'
 pubDate: 2019-07-19
 updatedDate: 2021-03-09

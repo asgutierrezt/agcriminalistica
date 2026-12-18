@@ -177,7 +177,7 @@ const shareText = encodeURIComponent(d.title);
       <a class="next" href={`/${next.id}/`}>
         <span class="next-label">Siguiente artículo <Icon name="arrow" size={18} /></span>
         <span class="next-body">
-          <Image src={next.data.cover} alt="" widths={[240, 400]} sizes="160px" class="next-img" />
+          <Image src={next.data.cover} alt={next.data.coverAlt} widths={[240, 400]} sizes="160px" class="next-img" />
           <span>
             <span class="next-cat">{next.data.category}</span>
             <strong>{next.data.title}</strong>
