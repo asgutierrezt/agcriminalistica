@@ -10,7 +10,6 @@ export const SITE = {
   // kept for structured data and the wa.me link.
   phone: '+593997154524',
   whatsapp: 'https://wa.me/593997154524',
-  partner: 'SIAF Cía. Ltda.',
   social: {
     facebook: 'https://www.facebook.com/agcriminalistica',
     instagram: 'https://www.instagram.com/agcriminalistica/',
