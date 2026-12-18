@@ -12,6 +12,7 @@ export const organizationSchema = {
   image: `${SITE.url}/logo-ag-criminalistica.png`,
   description: SITE.description,
   telephone: SITE.phone,
+  email: SITE.email,
   areaServed: { '@type': 'Country', name: 'Ecuador' },
   address: { '@type': 'PostalAddress', addressLocality: 'Quito', addressCountry: 'EC' },
   knowsAbout: [
@@ -44,6 +45,7 @@ export const organizationSchema = {
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: SITE.phone,
+    email: SITE.email,
     contactType: 'customer service',
     availableLanguage: 'es',
     areaServed: 'EC',
