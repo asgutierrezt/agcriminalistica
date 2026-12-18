@@ -40,6 +40,11 @@ const courses = defineCollection({
       status: z.string().default('Próximamente'),
       price: z.string().default('Consultar'),
       modality: z.string().default('Online'),
+      /** About to open: the page invites people to ask by WhatsApp or email. */
+      soon: z.boolean().default(false),
+      /** WhatsApp message prefilled by this course's buttons. */
+      whatsapp: z.string().optional(),
+      faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
       audience: z.array(z.string()),
       outcomes: z.array(z.string()),
       modules: z.array(z.string()),

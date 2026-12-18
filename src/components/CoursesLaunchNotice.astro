@@ -1,27 +1,31 @@
 ---
 /**
- * "No active courses yet" notice for the training pages: an inline banner,
- * plus a one-time popup (shown again after 7 days) so nobody signs up
- * believing a course is already running.
+ * Launch notice for the training pages: an inline banner, plus a one-time
+ * popup (shown again after 7 days). It points to the course about to open
+ * and says the other programs are still in preparation.
  */
 import Icon from './Icon.astro';
+import { whatsappLink } from '../data/site';
+const intro = '/courses/introduccion-a-la-criminalistica/';
+const introWa = whatsappLink('Hola, quiero información del curso de Introducción a la criminalística.');
 
 interface Props { interes?: string; popup?: boolean; tone?: 'light' | 'dark' }
-const { interes = 'criminalistica', popup = true, tone = 'light' } = Astro.props;
-const notify = `/contacto/?interes=${interes}`;
+const { popup = true, tone = 'light' } = Astro.props;
 ---
 <aside class:list={['launch', tone]} aria-labelledby="launch-t">
   <span class="ico" aria-hidden="true"><Icon name="clock" size={26} /></span>
   <div class="txt">
-    <p class="kicker">Próximo lanzamiento · Fecha por confirmar</p>
-    <h2 id="launch-t">Aún no hay cursos activos</h2>
+    <p class="kicker">Próxima apertura</p>
+    <h2 id="launch-t">Introducción a la criminalística abre muy pronto</h2>
     <p>
-      Nuestros programas de capacitación se encuentran en preparación y todavía no tienen fecha de inicio. Por ahora
-      no recibimos inscripciones ni pagos. Déjanos tus datos y serás de los primeros en conocer fechas, modalidad y
-      costos cuando abramos inscripciones.
+      Es nuestro primer curso: online y desde cero. Escríbenos y te enviamos la fecha de inicio, la duración y el
+      precio en cuanto se confirmen. Los demás programas siguen en preparación.
     </p>
   </div>
-  <a class="btn btn-primary" href={notify}>Avisarme del lanzamiento <Icon name="arrow" /></a>
+  <div class="acts">
+    <a class="btn btn-primary" href={introWa} target="_blank" rel="noopener"><Icon name="whatsapp" /> Pedir información</a>
+    <a class="btn btn-ghost-dark" href={intro}>Ver el curso <Icon name="arrow" /></a>
+  </div>
 </aside>
 
 {popup && (
@@ -29,15 +33,16 @@ const notify = `/contacto/?interes=${interes}`;
     <div class="card">
       <button type="button" class="x" data-close aria-label="Cerrar">×</button>
       <p class="kicker">Capacitación AG Criminalística</p>
-      <h2 id="launch-dlg-t">Cursos en preparación</h2>
+      <h2 id="launch-dlg-t">Introducción a la criminalística</h2>
       <p>
-        Por el momento <strong>no tenemos cursos activos</strong>. Estamos preparando nuestros programas de
-        criminalística y ciencias forenses; la fecha de lanzamiento aún no está definida.
+        Nuestro primer curso <strong>abre muy pronto</strong>: online y desde cero, para empezar en criminalística
+        sin estudios previos.
       </p>
-      <p>Si te interesa, te avisaremos apenas abramos inscripciones.</p>
+      <p>Escríbenos y te enviamos la fecha de inicio, la duración y el precio en cuanto se confirmen.</p>
       <div class="actions">
-        <a class="btn btn-primary" href={notify} autofocus>Quiero que me avisen</a>
-        <button type="button" class="btn btn-ghost-dark" data-close>Ver los programas</button>
+        <a class="btn btn-primary" href={introWa} target="_blank" rel="noopener" autofocus>Pedir información</a>
+        <a class="btn btn-ghost-dark" href={intro}>Ver el curso</a>
+        <button type="button" class="btn btn-ghost-dark" data-close>Seguir viendo</button>
       </div>
     </div>
   </dialog>
@@ -82,6 +87,7 @@ const notify = `/contacto/?interes=${interes}`;
   .txt p:last-child { color: #3b3320; max-width: 70ch; }
   .dark .txt p:last-child { color: var(--muted-on-ink); }
   .launch .btn { justify-self: start; white-space: nowrap; }
+  .acts { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 
   .launch-dlg { width: min(100% - 24px, 460px); max-width: none; padding: 0; border: 0; background: transparent; margin: auto; }
   .launch-dlg::backdrop { background: rgba(14, 16, 19, 0.6); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }

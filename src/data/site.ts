@@ -10,6 +10,8 @@ export const SITE = {
   // kept for structured data and the wa.me link.
   phone: '+593997154524',
   whatsapp: 'https://wa.me/593997154524',
+  /** Public contact email, shown in the footer, Contacto and course pages. */
+  email: 'info@agcriminalistica.com',
   social: {
     facebook: 'https://www.facebook.com/agcriminalistica',
     instagram: 'https://www.instagram.com/agcriminalistica/',
@@ -25,6 +27,10 @@ export const SITE = {
 } as const;
 
 export const WHATSAPP_DEFAULT = 'Hola, AG Criminalística. Quisiera hacer una consulta.';
+
+export function mailLink(subject?: string) {
+  return `mailto:${SITE.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`;
+}
 
 export function whatsappLink(text: string = WHATSAPP_DEFAULT) {
   return `${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
