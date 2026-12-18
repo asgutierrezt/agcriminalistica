@@ -67,7 +67,7 @@ const articleSchema = {
   image: new URL(d.cover.src, SITE.url).href,
   datePublished: d.pubDate.toISOString(),
   dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
-  author: { '@type': 'Person', name: d.author, url: `${SITE.url}/nosotros/` },
+  author: d.author === SITE.name ? { '@id': ORG_ID } : { '@type': 'Person', name: d.author, url: `${SITE.url}/nosotros/` },
   publisher: { '@id': ORG_ID },
   mainEntityOfPage: url,
   articleSection: d.category,

@@ -50,5 +50,3 @@ related: ['reconstruccion-3d-de-hechos', 'consultoria-para-abogados']
 El **peritaje criminalístico** aplica el método científico al estudio de la evidencia física de un hecho para responder a las cuatro preguntas de la investigación: **qué** ocurrió, **dónde**, **quién** intervino y **cómo**.
 
 Realizamos peritajes de parte y asesoría técnica en procesos penales y civiles, desde la inspección ocular técnica hasta la elaboración del informe pericial y su sustentación en audiencia. Prestamos especial atención a la **cadena de custodia**, porque incluso la evidencia mejor recolectada puede perder su valor si no se documenta correctamente.
-
-Trabajamos en colaboración con la consultora pericial SIAF Cía. Ltda.
