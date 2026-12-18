@@ -56,4 +56,4 @@ Para practicar el [embalaje](/glosario/#embalaje) y el registro de [cadena de cu
 
 ## Practica con método
 
-Un kit no sirve de mucho sin método. Te recomendamos acompañarlo con un buen libro (mira nuestra lista de los [mejores libros de criminalística](/mejores-libros-de-criminalistica/)), nuestro [manual gratuito de dactiloscopia](/manual-dactiloscopia/) y el [glosario forense](/glosario/). Y si estás empezando, mira nuestro [curso de criminalística online desde cero](/courses/criminalistica/).
+Un kit no sirve de mucho sin método. Te recomendamos acompañarlo con un buen libro (mira nuestra lista de los [mejores libros de criminalística](/mejores-libros-de-criminalistica/)), nuestro [manual gratuito de dactiloscopia](/manual-dactiloscopia/) y el [glosario forense](/glosario/). Y si estás empezando, mira nuestro [curso online Introducción a la criminalística](/courses/criminalistica/).

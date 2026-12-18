@@ -1,10 +1,10 @@
 ---
-title: 'Curso de criminalística online desde cero'
-seoTitle: 'Curso de criminalística online para principiantes'
-description: 'Curso de criminalística online para principiantes: la escena del hecho con el método POFRE, cadena de custodia, balística y accidentología vial.'
-tagline: 'Empieza en criminalística desde cero, en línea y a tu ritmo. Conoce cómo se trabaja la escena de un hecho antes de comprometerte con una carrera.'
+title: 'Introducción a la criminalística'
+seoTitle: 'Introducción a la criminalística: curso online'
+description: 'Introducción a la criminalística: curso online con los conceptos básicos de la escena del hecho (método POFRE), la balística y la accidentología vial.'
+tagline: 'Para quienes sienten interés por la criminalística y quieren adquirir sus conceptos básicos: un curso online, a tu ritmo y sin estudios previos.'
 cover: ../../assets/img/estudiantes.jpg
-coverAlt: 'Estudiante siguiendo en línea el curso de criminalística desde cero de AG Criminalística'
+coverAlt: 'Estudiante siguiendo en línea el curso Introducción a la criminalística de AG Criminalística'
 code: 'INTRO-01'
 order: 0
 status: 'Próxima apertura'
@@ -13,10 +13,10 @@ soon: true
 certificate: 'De participación'
 whatsapp: 'Hola, quiero información del curso de criminalística online.'
 audience:
-  - 'Bachilleres que están pensando en estudiar la carrera y quieren conocerla antes.'
-  - 'Estudiantes de Derecho y abogados que quieren entender la prueba técnica.'
-  - 'Policías, guardias y personal de seguridad que trabajan cerca de la escena.'
-  - 'Cualquier persona curiosa por la investigación criminal, sin estudios previos.'
+  - 'Personas a las que les interesa el campo de la criminalística y quieren conocerlo.'
+  - 'Quienes desean adquirir los conceptos básicos antes de estudiar o especializarse.'
+  - 'Estudiantes y profesionales de áreas cercanas (Derecho, seguridad) que quieren una base.'
+  - 'Cualquier persona curiosa por la investigación de un hecho, sin estudios previos.'
 outcomes:
   - 'Explicar qué se hace en cada paso del método POFRE: protección, observación, fijación, recolección y embalaje.'
   - 'Entender por qué la cadena de custodia empieza con el primer indicio y por qué el orden importa.'
@@ -43,7 +43,7 @@ faq:
 updatedDate: 2026-12-18
 ---
 
-¿Te interesa la criminalística pero no sabes por dónde empezar? Este **curso de criminalística online para principiantes** te muestra, **desde cero y en línea**, cómo se trabaja el lugar de un hecho sin perder ni alterar lo que hay en él.
+¿Te interesa la criminalística pero no sabes por dónde empezar? **Introducción a la criminalística** es un curso online para quienes sienten interés por el campo y quieren adquirir sus **conceptos básicos**. Te muestra, **desde cero y en línea**, cómo se trabaja el lugar de un hecho sin perder ni alterar lo que hay en él.
 
 El curso tiene dos módulos:
 

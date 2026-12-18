@@ -63,4 +63,4 @@ Si te interesa la [informática forense](/courses/informatica-forense/), este es
 
 **Si compras desde Ecuador:** los libros impresos suelen sumar envío e impuestos de importación; varios de estos títulos tienen versión Kindle, que se descarga al instante.
 
-Complementa la lectura con nuestro [glosario forense](/glosario/) y, si estás empezando, mira nuestro [curso de criminalística online desde cero](/courses/criminalistica/). Encuentra más títulos y equipo en la [biblioteca forense](/biblioteca/).
+Complementa la lectura con nuestro [glosario forense](/glosario/) y, si estás empezando, mira nuestro [curso online Introducción a la criminalística](/courses/criminalistica/). Encuentra más títulos y equipo en la [biblioteca forense](/biblioteca/).

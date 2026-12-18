@@ -16,7 +16,7 @@ faq:
   - q: '¿Para quién es?'
     a: 'Para quien quiere iniciarse en la investigación criminal o penal: estudiantes, profesionales del derecho y la seguridad, y cualquier persona interesada en el trabajo del investigador forense o judicial.'
   - q: '¿Qué hago después?'
-    a: 'Si quieres seguir, el curso de criminalística online desde cero trabaja la escena del hecho con el método POFRE, la cadena de custodia, la balística y la accidentología vial.'
+    a: 'Si quieres seguir, el curso Introducción a la criminalística trabaja la escena del hecho con el método POFRE, la cadena de custodia, la balística y la accidentología vial.'
 audience:
   - 'Público en general, estudiantes y profesionales del derecho, auditoría, seguridad, investigación y políticas públicas.'
   - 'Cualquier persona que desee iniciarse en la investigación técnico-científica del delito, la seguridad y la prevención del crimen.'
@@ -38,4 +38,4 @@ Además, analizaremos cómo el trabajo sincronizado entre estas dos áreas es fu
 
 Está pensado para quien busca un primer **curso de investigación penal** o quiere saber qué hace un **investigador forense** antes de dar un paso más grande. Es online y gratuito.
 
-Cuando termines, puedes seguir con el [curso de criminalística online desde cero](/courses/criminalistica/), que trabaja la escena del hecho con el método POFRE, la cadena de custodia, la balística y la accidentología vial.
+Cuando termines, puedes seguir con el [curso online Introducción a la criminalística](/courses/criminalistica/), que trabaja la escena del hecho con el método POFRE, la cadena de custodia, la balística y la accidentología vial.
