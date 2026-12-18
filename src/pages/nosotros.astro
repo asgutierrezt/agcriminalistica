@@ -9,13 +9,6 @@ import Fingerprint from '../components/Fingerprint.astro';
 import logoGreen from '../assets/img/criminalistica-6.png';
 
 const crumbs = [{ name: 'Inicio', path: '/' }, { name: 'Nosotros', path: '/nosotros/' }];
-const person = {
-  '@type': 'Person',
-  name: 'Alberto Gutiérrez',
-  honorificPrefix: 'Magíster',
-  worksFor: { '@id': `${SITE.url}/#organization` },
-  sameAs: [SITE.social.linkedin],
-};
 const values = [
   { icon: 'cap', t: 'Formación', d: 'Somos expertos en investigación forense y, además, contamos con las destrezas y competencias didácticas necesarias para dirigir procesos de enseñanza y formación de adultos profesionales.' },
   { icon: 'lightbulb', t: 'Innovación', d: 'Somos amigos de la tecnología y utilizamos todo el potencial de las herramientas digitales para innovar nuestros procesos de formación.' },
@@ -24,9 +17,9 @@ const values = [
 ---
 <Base
   title="Nosotros: peritos criminalísticos en Ecuador"
-  description="AG Criminalística, dirigida por el Magíster Alberto Gutiérrez: peritaje criminalístico, reconstrucción 3D de hechos, consultoría y capacitación en Ecuador."
+  description="AG Criminalística: peritos y docentes en criminalística. Peritaje, reconstrucción 3D de hechos, consultoría para abogados y capacitación en todo Ecuador."
   socialDescription="Quiénes somos: un equipo de criminalistas que convierte la evidencia en prueba técnica que se entiende y se defiende."
-  schema={[person, breadcrumbSchema(crumbs)]}
+  schema={[breadcrumbSchema(crumbs)]}
 >
   <PageHero
     label="Conócenos"
@@ -89,13 +82,13 @@ const values = [
   <section class="section ink grid-bg">
     <div class="container two">
       <!-- Credential card (forensic ID style) in place of a photo. -->
-      <div class="badge" aria-label="Credencial: Magíster Alberto Gutiérrez">
+      <div class="badge" aria-label="Credencial: dirección académica de AG Criminalística">
         <Fingerprint class="badge-fp" />
         <div class="badge-top">
           <span class="mono" aria-hidden="true">AG</span>
           <span class="badge-k">Credencial · Dirección académica</span>
         </div>
-        <p class="badge-name">Magíster Alberto Gutiérrez</p>
+        <p class="badge-name">Dirección académica</p>
         <dl>
           <div><dt>Áreas</dt><dd>Peritaje · Reconstrucción 3D · Formación</dd></div>
           <div><dt>Cobertura</dt><dd>Todo Ecuador</dd></div>
@@ -104,9 +97,10 @@ const values = [
       </div>
       <div class="copy">
         <p class="label cyan">Dirección académica</p>
-        <h2 class="h-section">Magíster Alberto Gutiérrez</h2>
+        <h2 class="h-section">Un magíster al frente.</h2>
         <p>
-          Autor de los artículos de nuestro blog y divulgador de la investigación
+          La dirección académica está a cargo de un magíster en el área, autor de los artículos de nuestro blog y
+          divulgador de la investigación
           científica del delito: la investigación criminalística en Ecuador, la crisis carcelaria y el campo laboral
           del criminalista.
         </p>
@@ -116,7 +110,6 @@ const values = [
         </p>
         <div class="btn-row">
           <a class="btn btn-primary" href="/contacto/">Contáctanos <Icon name="arrow" /></a>
-          <a class="btn btn-ghost" href={SITE.social.linkedin} target="_blank" rel="noopener"><Icon name="linkedin" /> LinkedIn</a>
         </div>
       </div>
     </div>

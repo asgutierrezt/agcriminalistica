@@ -11,8 +11,6 @@ tags: ['ransomware', 'ciberseguridad', 'CNT', 'Ecuador', 'phishing']
 featured: true
 ---
 
-*Por Magíster Alberto Gutiérrez*
-
 Era el año 1989 y los disquetes de 5,25 pulgadas vivían sus años de popularidad: representaban la manera más fácil y rápida de compartir información. Con la etiqueta “Disquete de información introductoria sobre el SIDA” (enfermedad identificada casi una década antes), **20 000 copias fueron distribuidas en unos 90 países** por correo postal. Al ejecutar el disquete, el usuario encontraba un cuestionario que le permitiría conocer si pertenecía a algún grupo con mayor riesgo de contraer VIH.
 
 Al día siguiente, todos los que realizaron el cuestionario, al encender sus computadoras, se encontraron con una ventana roja y un mensaje que solicitaba “renovar la licencia”; mientras tanto, la máquina permanecería bloqueada. El programa había cifrado el disco duro y solo pagando 189 USD a una tal PC Cyborg Corporation se enviaría la clave para recuperar el control de los archivos. Empezaba así **el primer ataque ransomware de la historia**.
