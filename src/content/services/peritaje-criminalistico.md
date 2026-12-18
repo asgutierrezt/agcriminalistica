@@ -51,4 +51,6 @@ El **peritaje criminalístico** aplica el método científico al estudio de la e
 
 Realizamos peritajes de parte y asesoría técnica en procesos penales y civiles, desde la inspección ocular técnica hasta la elaboración del informe pericial y su sustentación en audiencia. Prestamos especial atención a la **cadena de custodia**, porque incluso la evidencia mejor recolectada puede perder su valor si no se documenta correctamente.
 
+En siniestros viales también hacemos la [reconstrucción 3D de accidentes de tránsito](/servicios/reconstruccion-3d-accidentes-de-transito/).
+
 Trabajamos en colaboración con la consultora pericial SIAF Cía. Ltda.

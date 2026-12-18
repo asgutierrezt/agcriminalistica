@@ -79,7 +79,10 @@ const faqSchema = {
             <li><Icon name="check" size={20} /> <span><strong>{b.t}.</strong> {b.d}</span></li>
           ))}
         </ul>
-        <a class="btn btn-primary" href="/servicios/reconstruccion-3d-de-hechos/">Conocer el servicio <Icon name="arrow" /></a>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/servicios/reconstruccion-3d-de-hechos/">Conocer el servicio <Icon name="arrow" /></a>
+          <a class="btn btn-ghost" href="/servicios/reconstruccion-3d-accidentes-de-transito/">Accidentes de tránsito <Icon name="arrow" /></a>
+        </div>
       </div>
       <figure class="reco-fig reveal">
         <Image src={scene3d} alt="Ilustración de una reconstrucción digital de la escena del crimen con peritos analizando indicios" widths={[480, 760, 1080]} sizes="(min-width: 960px) 520px, 92vw" class="reco-img" />

@@ -52,3 +52,5 @@ La **reconstrucción 3D de los hechos** permite ver lo que los informes describe
 Es una herramienta especialmente útil en audiencia: ayuda a jueces, fiscales y abogados a comprender relaciones espaciales —distancias, ángulos de visión, trayectorias o posiciones— que son difíciles de imaginar solo con planos y fotografías.
 
 Cada reconstrucción se acompaña de un informe que explica las fuentes utilizadas y la metodología, de modo que el trabajo pueda ser revisado y defendido técnicamente.
+
+Si tu caso es un choque, un atropellamiento o un siniestro en la vía, mira la [reconstrucción 3D de accidentes de tránsito](/servicios/reconstruccion-3d-accidentes-de-transito/).
