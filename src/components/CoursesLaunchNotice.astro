@@ -6,8 +6,8 @@
  */
 import Icon from './Icon.astro';
 import { whatsappLink } from '../data/site';
-const intro = '/courses/introduccion-a-la-criminalistica/';
-const introWa = whatsappLink('Hola, quiero información del curso de Introducción a la criminalística.');
+const intro = '/courses/criminalistica/';
+const introWa = whatsappLink('Hola, quiero información del curso de criminalística online.');
 
 interface Props { interes?: string; popup?: boolean; tone?: 'light' | 'dark' }
 const { popup = true, tone = 'light' } = Astro.props;
@@ -16,7 +16,7 @@ const { popup = true, tone = 'light' } = Astro.props;
   <span class="ico" aria-hidden="true"><Icon name="clock" size={26} /></span>
   <div class="txt">
     <p class="kicker">Próxima apertura</p>
-    <h2 id="launch-t">Introducción a la criminalística abre muy pronto</h2>
+    <h2 id="launch-t">El curso de criminalística desde cero abre muy pronto</h2>
     <p>
       Es nuestro primer curso: online y desde cero. Escríbenos y te enviamos la fecha de inicio, la duración y el
       precio en cuanto se confirmen. Los demás programas siguen en preparación.
@@ -33,7 +33,7 @@ const { popup = true, tone = 'light' } = Astro.props;
     <div class="card">
       <button type="button" class="x" data-close aria-label="Cerrar">×</button>
       <p class="kicker">Capacitación AG Criminalística</p>
-      <h2 id="launch-dlg-t">Introducción a la criminalística</h2>
+      <h2 id="launch-dlg-t">Curso de criminalística desde cero</h2>
       <p>
         Nuestro primer curso <strong>abre muy pronto</strong>: online y desde cero, para empezar en criminalística
         sin estudios previos.

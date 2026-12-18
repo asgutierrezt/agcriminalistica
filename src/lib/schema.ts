@@ -64,6 +64,7 @@ export const websiteSchema = {
 export function breadcrumbSchema(items: { name: string; path: string }[]) {
   return {
     '@type': 'BreadcrumbList',
+    name: items.map((it) => it.name).join(' › '),
     itemListElement: items.map((it, i) => ({
       '@type': 'ListItem',
       position: i + 1,

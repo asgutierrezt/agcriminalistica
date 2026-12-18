@@ -17,6 +17,8 @@ const legacyRedirects = {
   '/un-ciberataque-que-deberia-preocuparnos-a-todos/whatsapp-image-2021-08-04-at-19-15-06-2':
     '/un-ciberataque-que-deberia-preocuparnos-a-todos/',
   '/courses': '/cursos/',
+  // The beginners' course moved to /courses/criminalistica/ (that URL already ranks for «curso de criminalística»).
+  '/courses/introduccion-a-la-criminalistica': '/courses/criminalistica/',
   '/contact': '/contacto/',
   '/about': '/nosotros/',
 };

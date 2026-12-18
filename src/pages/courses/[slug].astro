@@ -21,10 +21,10 @@ const { Content } = await render(course);
 const d = course.data;
 const others = courses.filter((c) => c.id !== course.id);
 const BIBLIO: Record<string, string[]> = {
-  criminalistica: ['montiel-criminalistica', 'saferstein', 'fisher', 'es-peritaje'],
+  'formacion-de-peritos': ['montiel-criminalistica', 'saferstein', 'fisher', 'es-peritaje'],
   'informatica-forense': ['casey', 'saferstein'],
   'investigacion-del-crimen': ['moreno-introduccion', 'rodriguez-criminologia', 'geberth', 'bertino'],
-  'introduccion-a-la-criminalistica': ['montiel-criminalistica', 'moreno-introduccion', 'saferstein'],
+  criminalistica: ['montiel-criminalistica', 'moreno-introduccion', 'saferstein'],
 };
 
 const crumbs = [
