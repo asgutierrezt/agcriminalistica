@@ -9,6 +9,7 @@ coverAlt: 'Guía 2026: los mejores libros de criminalística'
 category: 'Criminalística'
 tags: ['libros de criminalística', 'ciencias forenses', 'estudiar criminalística', 'bibliografía']
 affiliate: true
+courseCta: true
 featured: true
 picks: ['moreno-introduccion', 'saferstein', 'fisher']
 compare: ['moreno-introduccion', 'rodriguez-criminologia', 'saferstein', 'james-nordby', 'fisher', 'robinson', 'geberth', 'bevel-gardner', 'heard', 'casey']
@@ -62,4 +63,4 @@ Si te interesa la [informática forense](/courses/informatica-forense/), este es
 
 **Si compras desde Ecuador:** los libros impresos suelen sumar envío e impuestos de importación; varios de estos títulos tienen versión Kindle, que se descarga al instante.
 
-Complementa la lectura con nuestro [glosario forense](/glosario/) y, si quieres formarte como perito, conoce nuestro [curso de criminalística](/courses/criminalistica/). Encuentra más títulos y equipo en la [biblioteca forense](/biblioteca/).
+Complementa la lectura con nuestro [glosario forense](/glosario/) y, si estás empezando, mira nuestro [curso de criminalística online desde cero](/courses/criminalistica/). Encuentra más títulos y equipo en la [biblioteca forense](/biblioteca/).

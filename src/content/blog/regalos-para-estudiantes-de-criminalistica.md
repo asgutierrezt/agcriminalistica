@@ -9,6 +9,7 @@ coverAlt: 'Ideas de regalo para estudiantes de criminalística'
 category: 'Criminalística'
 tags: ['regalos', 'estudiantes de criminalística', 'libros forenses', 'equipo forense']
 affiliate: true
+courseCta: true
 picks: ['moreno-introduccion', 'brocha-magnetica', 'rodriguez-criminologia']
 ---
 
