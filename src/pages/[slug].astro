@@ -164,6 +164,21 @@ const shareText = encodeURIComponent(d.title);
 
       {d.compare.length > 0 && <CompareTable ids={d.compare} />}
 
+      {d.courseCta && (
+        <aside class="course-cta" aria-labelledby="curso-cta">
+          <p class="label">Cursos online</p>
+          <h2 id="curso-cta">¿Empiezas en criminalística? Aprende con nosotros.</h2>
+          <p>
+            Si estás empezando, nuestro curso online Introducción a la criminalística explica la
+            escena de un hecho con el método POFRE, la cadena de custodia, la balística y la accidentología vial.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="/courses/criminalistica/">Ver Introducción a la criminalística <Icon name="arrow" /></a>
+            <a class="btn btn-ghost" href="/courses/investigacion-del-crimen/">Probar el curso gratis</a>
+          </div>
+        </aside>
+      )}
+
       {reading.length > 0 && <ReadMore ids={reading} />}
 
       <aside class="share" aria-label="Compartir">
@@ -261,6 +276,9 @@ const shareText = encodeURIComponent(d.title);
   .next-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; }
   .next-cat { display: block; font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.25rem; }
   .next strong { font-size: 1.15rem; line-height: 1.25; color: var(--ink); }
+  .course-cta { display: grid; gap: 0.8rem; padding: clamp(1.3rem, 1rem + 2vw, 2rem); border-radius: 18px; background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--cyan-ink); }
+  .course-cta h2 { font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem); line-height: 1.2; }
+  .course-cta p:not(.label) { color: var(--muted); }
   .cta { border-radius: 18px; padding: clamp(1.5rem, 1rem + 3vw, 2.5rem); display: grid; gap: 0.9rem; }
   .cta h2 { color: var(--white); font-size: var(--step-2); }
   .related { display: grid; gap: 1.25rem; }

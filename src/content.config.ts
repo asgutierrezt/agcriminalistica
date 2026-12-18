@@ -18,6 +18,8 @@ const blog = defineCollection({
       featured: z.boolean().default(false),
       /** Contains Amazon affiliate links: shows the disclosure at the top. */
       affiliate: z.boolean().default(false),
+      /** Shows the beginners' course box after the article. */
+      courseCta: z.boolean().default(false),
       /** Library item ids shown as "Nuestras elecciones" at the top of a guide. */
       picks: z.array(z.string()).default([]),
       /** Library item ids for the comparison table at the end of a guide. */
@@ -42,6 +44,7 @@ const courses = defineCollection({
       modality: z.string().default('Online'),
       /** About to open: the page invites people to ask by WhatsApp or email. */
       soon: z.boolean().default(false),
+      certificate: z.string().optional(),
       /** WhatsApp message prefilled by this course's buttons. */
       whatsapp: z.string().optional(),
       faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
