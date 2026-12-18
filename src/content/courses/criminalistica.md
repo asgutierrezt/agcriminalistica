@@ -1,8 +1,8 @@
 ---
 title: 'Curso de criminalística online desde cero'
 seoTitle: 'Curso de criminalística online para principiantes'
-description: 'Curso de criminalística online para principiantes: escena del crimen, cadena de custodia, huellas, balística básica e informe pericial. Desde cero.'
-tagline: 'Empieza en criminalística desde cero, en línea y sin dejar tu trabajo, con peritos en ejercicio. Pruébala antes de comprometerte con una carrera.'
+description: 'Curso de criminalística online para principiantes: la escena del hecho con el método POFRE, cadena de custodia, balística y accidentología vial.'
+tagline: 'Empieza en criminalística desde cero, en línea y a tu ritmo. Conoce cómo se trabaja la escena de un hecho antes de comprometerte con una carrera.'
 cover: ../../assets/img/estudiantes.jpg
 coverAlt: 'Estudiante siguiendo en línea el curso de criminalística desde cero de AG Criminalística'
 code: 'INTRO-01'
@@ -18,17 +18,13 @@ audience:
   - 'Policías, guardias y personal de seguridad que trabajan cerca de la escena.'
   - 'Cualquier persona curiosa por la investigación criminal, sin estudios previos.'
 outcomes:
-  - 'Entender qué hace un criminalista y en qué se diferencia de otras ciencias forenses.'
-  - 'Reconocer cómo se trabaja una escena del crimen y por qué importa la cadena de custodia.'
-  - 'Conocer lo básico de las huellas dactilares, la balística y la evidencia digital.'
-  - 'Saber cómo se arma un informe pericial y qué papel cumple en un juicio.'
+  - 'Explicar qué se hace en cada paso del método POFRE: protección, observación, fijación, recolección y embalaje.'
+  - 'Entender por qué la cadena de custodia empieza con el primer indicio y por qué el orden importa.'
+  - 'Conocer las áreas de la criminalística y ver de cerca la balística y la accidentología vial.'
+  - 'Distinguir la criminalística de la criminología.'
 modules:
-  - 'Qué es la criminalística'
-  - 'La escena del crimen y la cadena de custodia'
-  - 'Huellas dactilares (dactiloscopia)'
-  - 'Balística básica'
-  - 'Informática forense básica'
-  - 'Cómo se hace un informe pericial'
+  - 'La escena del hecho: el método POFRE (6 lecciones)'
+  - 'Las áreas de la criminalística: balística y accidentología vial (4 lecciones)'
 faq:
   - q: '¿Necesito estudios previos?'
     a: 'No. El curso está pensado para empezar desde cero, en lenguaje sencillo.'
@@ -47,8 +43,13 @@ faq:
 updatedDate: 2026-12-18
 ---
 
-¿Te interesa la criminalística pero no sabes por dónde empezar? Este **curso de criminalística online para principiantes** te muestra, **desde cero y en línea**, cómo se investiga un hecho con método científico: qué se hace en la escena del crimen, cómo se protege la evidencia con la **cadena de custodia**, cómo se identifican las **huellas dactilares**, qué analiza la **balística** y cómo termina todo en un **informe pericial** ante un tribunal.
+¿Te interesa la criminalística pero no sabes por dónde empezar? Este **curso de criminalística online para principiantes** te muestra, **desde cero y en línea**, cómo se trabaja el lugar de un hecho sin perder ni alterar lo que hay en él.
 
-Lo dictan peritos en ejercicio, bajo la dirección académica del magíster Alberto Gutiérrez, con ejemplos explicados sin tecnicismos. Es una formación corta y práctica para conocer la profesión antes de comprometerte con una carrera de varios años, o para complementar tus estudios o tu trabajo.
+El curso tiene dos módulos:
 
-Estamos por habilitarlo. **Escríbenos por WhatsApp o al correo** y te enviamos la fecha de inicio, la duración, la modalidad y el precio en cuanto se confirmen.
+- **Módulo 1 · La escena del hecho: el método POFRE.** Paso a paso: protección, observación, fijación, recolección y embalaje, con la **cadena de custodia** desde el primer indicio.
+- **Módulo 2 · Las áreas de la criminalística.** Seguimos al indicio hasta el laboratorio y vemos de cerca la **balística**, que lee las marcas que un arma deja en balas y vainas, y la **accidentología vial**, que reconstruye siniestros de tránsito. Cierra con la diferencia entre criminalística y criminología.
+
+Cada lección trae su guía en PDF. La dirección académica está a cargo del magíster Alberto Gutiérrez. Es una formación corta para conocer la profesión antes de comprometerte con una carrera de varios años, o para complementar tus estudios o tu trabajo.
+
+Estamos por habilitarlo. **Escríbenos por WhatsApp o al correo** y te enviamos la fecha de inicio y el precio en cuanto se confirmen.
