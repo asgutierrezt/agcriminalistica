@@ -10,12 +10,9 @@ export const SITE = {
   // kept for structured data and the wa.me link.
   phone: '+593997154524',
   whatsapp: 'https://wa.me/593997154524',
-  founder: 'Magíster Alberto Gutiérrez',
-  partner: 'SIAF Cía. Ltda.',
   social: {
     facebook: 'https://www.facebook.com/agcriminalistica',
     instagram: 'https://www.instagram.com/agcriminalistica/',
-    linkedin: 'https://www.linkedin.com/in/alberto-gutierrez-tigse/',
   },
   /** Web3Forms access key: submissions are delivered to the owner's inbox. */
   web3formsKey: '55854f04-3393-4c31-bea1-28433f1d56b8',
