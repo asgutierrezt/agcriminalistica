@@ -31,5 +31,3 @@ un proveedor: es un sitio estático en un repositorio público y la clave quedar
 
 © AG Criminalística. Todos los derechos reservados. El código es público solo para publicar el sitio;
 no se concede permiso para copiar o reutilizar sus textos, imágenes, diseño ni código.
-
-<!-- PR de prueba (2026-12-20): este comentario no cambia el sitio y puede borrarse. -->
