@@ -20,5 +20,12 @@
     "@types/three": "^0.187.0",
     "meshoptimizer": "^0.25.0",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    },
+    "domutils": "4.1.2"
   }
 }
